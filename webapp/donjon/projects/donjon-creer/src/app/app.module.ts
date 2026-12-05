@@ -7,7 +7,7 @@ import { provideHttpClient, withInterceptorsFromDi, withXhr } from '@angular/com
 import { ApercuModule, CarteScenarioModule, DonjonModule, VisualisationModule } from 'donjon';
 import { AppComponent } from './app.component';
 import { AppRoutingModule } from './app-routing.module';
-import { BrowserAnimationsModule } from '@angular/platform-browser/animations';
+import { BrowserModule } from '@angular/platform-browser';
 import { CollapseModule } from 'ngx-bootstrap/collapse';
 import { CommonModule } from '@angular/common';
 import { EditeurComponent } from './editeur/editeur.component';
@@ -26,8 +26,8 @@ const DEFAULT_ACE_CONFIG: AceConfigInterface = {
   ],
   bootstrap: [AppComponent],
   imports: [
+    BrowserModule,
     CommonModule,
-    BrowserAnimationsModule,
     FormsModule,
     AppRoutingModule,
     CollapseModule,
