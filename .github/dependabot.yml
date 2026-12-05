@@ -26,8 +26,9 @@ updates:
     schedule:
       interval: monthly
     ignore:
-      # doit suivre engines.vscode
+      # doit suivre engines.vscode (1.125)
       - dependency-name: "@types/vscode"
+      # suit le Node intégré à VS Code (24 depuis VS Code 1.123)
       - dependency-name: "@types/node"
         update-types: ["version-update:semver-major"]
   - package-ecosystem: github-actions
