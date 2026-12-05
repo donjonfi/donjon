@@ -1,6 +1,6 @@
 
-export const version = "3.14.0"
-export const versionNum = 31400;
+export const version = "3.15.0"
+export const versionNum = 31500;
 
 export enum EClasseRacine {
   intitule = 'intitule',
