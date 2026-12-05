@@ -4,7 +4,7 @@ import { provideHttpClient, withInterceptorsFromDi, withXhr } from '@angular/com
 
 import { ApercuModule, CarteScenarioModule, DonjonModule, VisualisationModule } from 'donjon';
 import { AppComponent } from './app.component';
-import { BrowserAnimationsModule } from '@angular/platform-browser/animations';
+import { BrowserModule } from '@angular/platform-browser';
 import { CollapseModule } from 'ngx-bootstrap/collapse';
 import { CommonModule } from '@angular/common';
 import { FormsModule } from '@angular/forms';
@@ -18,8 +18,8 @@ import { TooltipModule } from 'ngx-bootstrap/tooltip';
   ],
   bootstrap: [AppComponent],
   imports: [
+    BrowserModule,
     CommonModule,
-    BrowserAnimationsModule,
     FormsModule,
     CollapseModule,
     TooltipModule,
