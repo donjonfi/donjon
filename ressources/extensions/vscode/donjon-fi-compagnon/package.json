@@ -13,7 +13,7 @@
   "icon": "donjon128.png",
   "preview": false,
   "engines": {
-    "vscode": "^1.71.0"
+    "vscode": "^1.125.0"
   },
   "categories": [
     "Programming Languages"
@@ -93,8 +93,8 @@
     "watch": "tsc -watch -p ./"
   },
   "devDependencies": {
-    "@types/node": "^18.0.0",
-    "@types/vscode": "^1.71.0",
+    "@types/node": "^24.15.0",
+    "@types/vscode": "1.125.0",
     "typescript": "^7.0.2"
   }
 }
