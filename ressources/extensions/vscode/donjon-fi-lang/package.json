@@ -33,9 +33,9 @@
     "test": "tsc -p ./ && node --test out/declarationScanner.test.js out/formatter.test.js"
   },
   "devDependencies": {
-    "@types/node": "^24.15.0",
+    "@types/node": "^24.19.5",
     "@types/vscode": "1.125.0",
-    "typescript": "^7.0.2"
+    "typescript": "^7.1.2"
   },
   "contributes": {
     "languages": [
